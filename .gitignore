@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.runner-upgrade/
+.runner
+.runner_migrated
+.credentials*
+.service
+.env
+.path
+_diag/
+_work/
+*.tar.gz
